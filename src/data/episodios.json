@@ -1,10 +1,16 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "episodios": [
     {
+      "id": "gUPqLOm_cQg",
+      "titulo": "George Akerlof ganó el Nobel explicando por qué te llega lo que nadie más quiso",
+      "vistas": "3.7 K",
+      "publicado": "2026-11-29"
+    },
+    {
       "id": "4avjq03TX8Q",
-      "titulo": "Qué compraron 13 grandes inversionistas y cómo usarlo sin copiar su portafolio.",
+      "titulo": "Qué compraron Berkshire, Renaissance y Druckenmiller y por qué no copiarlos",
       "vistas": "12 K",
       "publicado": "2026-11-22"
     },
@@ -31,12 +37,6 @@
       "titulo": "El dinero en el mundo se duplica cada 9 años y tu estado de cuenta no lo muestra",
       "vistas": "28 K",
       "publicado": "2026-10-25"
-    },
-    {
-      "id": "zBt1qVGykwc",
-      "titulo": "Por qué los bonos volvieron a competir con la bolsa por primera vez desde 2008",
-      "vistas": "11 K",
-      "publicado": "2026-10-18"
     }
   ]
 }
