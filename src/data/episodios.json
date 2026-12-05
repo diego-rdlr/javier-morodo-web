@@ -1,11 +1,23 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-05",
   "episodios": [
+    {
+      "id": "UqZ9WK0gOIk",
+      "titulo": "Lo que Warren Buffett hizo después de los 55 años y por qué nunca es tarde",
+      "vistas": "6",
+      "publicado": null
+    },
+    {
+      "id": "a8vljl52Kss",
+      "titulo": "Bitcoin y la amenaza cuántica, mis 3 conclusiones antes de entrar en pánico - Episodio Especial",
+      "vistas": "13 K",
+      "publicado": "2026-12-04"
+    },
     {
       "id": "gUPqLOm_cQg",
       "titulo": "George Akerlof ganó el Nobel explicando por qué te llega lo que nadie más quiso",
-      "vistas": "19 K",
+      "vistas": "21 K",
       "publicado": "2026-11-29"
     },
     {
@@ -17,7 +29,7 @@
     {
       "id": "Js9tYLtTOok",
       "titulo": "Cómo dejar de vender en pánico cuando tu portafolio se pone en rojo y qué hacer antes",
-      "vistas": "14 K",
+      "vistas": "15 K",
       "publicado": "2026-11-15"
     },
     {
@@ -25,18 +37,6 @@
       "titulo": "Lo que aprendí después de vender antes de tiempo, uno de mis peores errores",
       "vistas": "16 K",
       "publicado": "2026-11-08"
-    },
-    {
-      "id": "TShRdX1Qre0",
-      "titulo": "Mi peor error financiero: la historia detrás de mi trauma con los bienes raíces",
-      "vistas": "10 K",
-      "publicado": "2026-11-01"
-    },
-    {
-      "id": "EUAvIrq0qsA",
-      "titulo": "El dinero en el mundo se duplica cada 9 años y tu estado de cuenta no lo muestra",
-      "vistas": "28 K",
-      "publicado": "2026-10-25"
     }
   ]
 }
