@@ -76,49 +76,50 @@ const empresas: Empresa[] = [
 
     <ul class="empresas__grid">
       {
-        empresas.map((e, i) => (
-          <li class:list={['empresa', e.href && 'empresa--enlace']}>
-            <div class="mini empresa__fila">
-              <span class="empresa__num">{String(i + 1).padStart(2, '0')}</span>
-              <span class="empresa__periodo">
-                {e.periodo}
-                {e.href && <span aria-hidden="true"> ↗</span>}
+        empresas.map((e, i) => {
+          // Logo con respaldo: si la imagen no carga (p. ej. una pestaña abierta desde antes de
+          // un deploy), el script de Base.astro la oculta y muestra el nombre en su lugar.
+          const marca = e.logo ? (
+            <>
+              <Image
+                src={e.logo.src}
+                alt={e.nombre}
+                width={e.logo.w}
+                densities={[1, 2]}
+                class="empresa__logo"
+                style={`--alto: ${e.logo.h}px`}
+              />
+              <span class="display empresa__marca" data-respaldo hidden>
+                {e.nombre}
               </span>
-            </div>
-            <h3 class="empresa__nombre">
-              {e.href ? (
-                // El ::after del link cubre toda la tarjeta.
-                <a class="empresa__enlace" href={e.href} target="_blank" rel="noopener noreferrer">
-                  {e.logo ? (
-                    <Image
-                      src={e.logo.src}
-                      alt={e.nombre}
-                      width={e.logo.w}
-                      densities={[1, 2]}
-                      class="empresa__logo"
-                      style={`--alto: ${e.logo.h}px`}
-                    />
-                  ) : (
-                    <span class="display empresa__marca">{e.nombre}</span>
-                  )}
-                </a>
-              ) : e.logo ? (
-                <Image
-                  src={e.logo.src}
-                  alt={e.nombre}
-                  width={e.logo.w}
-                  densities={[1, 2]}
-                  class="empresa__logo"
-                  style={`--alto: ${e.logo.h}px`}
-                />
-              ) : (
-                <span class="display empresa__marca">{e.nombre}</span>
-              )}
-            </h3>
-            <p class="empresa__rol">{e.rol}</p>
-            <p class="empresa__desc">{e.descripcion}</p>
-          </li>
-        ))
+            </>
+          ) : (
+            <span class="display empresa__marca">{e.nombre}</span>
+          );
+          return (
+            <li class:list={['empresa', e.href && 'empresa--enlace']}>
+              <div class="mini empresa__fila">
+                <span class="empresa__num">{String(i + 1).padStart(2, '0')}</span>
+                <span class="empresa__periodo">
+                  {e.periodo}
+                  {e.href && <span aria-hidden="true"> ↗</span>}
+                </span>
+              </div>
+              <h3 class="empresa__nombre">
+                {e.href ? (
+                  // El ::after del link cubre toda la tarjeta.
+                  <a class="empresa__enlace" href={e.href} target="_blank" rel="noopener noreferrer">
+                    {marca}
+                  </a>
+                ) : (
+                  marca
+                )}
+              </h3>
+              <p class="empresa__rol">{e.rol}</p>
+              <p class="empresa__desc">{e.descripcion}</p>
+            </li>
+          );
+        })
       }
     </ul>
   </div>
