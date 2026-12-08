@@ -119,6 +119,34 @@ const jsonLd = {
     <meta name="twitter:image:alt" content={ogAlt} />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <!--
+      Imágenes rotas: cada deploy borra las imágenes de la versión anterior, así que una pestaña
+      abierta desde antes puede pedir archivos que ya no existen. En vez del ícono roto y el alt,
+      la imagen se oculta; si trae un respaldo [data-respaldo] justo después, se muestra ese.
+      Va en el <head> para escuchar desde antes de que carguen las imágenes.
+    -->
+    <script is:inline>
+      document.addEventListener(
+        'error',
+        (e) => {
+          const img = e.target;
+          if (!(img instanceof HTMLImageElement)) return;
+          img.dataset.rota = '';
+          const respaldo = img.nextElementSibling;
+          if (respaldo && respaldo.hasAttribute('data-respaldo')) respaldo.hidden = false;
+        },
+        true,
+      );
+    </script>
+    <style is:global>
+      img[data-rota] {
+        visibility: hidden;
+      }
+      img[data-rota]:has(+ [data-respaldo]) {
+        display: none;
+      }
+    </style>
   </head>
   <body>
     <slot />
