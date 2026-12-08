@@ -14,6 +14,8 @@ type Empresa = {
   logo?: { src: ImageMetadata; w: number; h: number };
   rol: string;
   descripcion: string;
+  /** Sitio de la empresa: la tarjeta completa lleva ahí (pestaña nueva). */
+  href?: string;
 };
 
 const empresas: Empresa[] = [
@@ -37,6 +39,7 @@ const empresas: Empresa[] = [
     logo: { src: revolv, w: 150, h: 33 },
     rol: 'Socio gestor y cofundador',
     descripcion: 'Gestora de activos alternativos enfocada en blockchain y activos digitales.',
+    href: 'https://revolv.capital',
   },
   {
     periodo: '2023 →',
@@ -49,8 +52,9 @@ const empresas: Empresa[] = [
     periodo: 'Hoy',
     nombre: 'Genivs Ventures',
     logo: { src: genivs, w: 220, h: 32 },
-    rol: 'Inversionista',
+    rol: 'Socio gestor y cofundador',
     descripcion: 'Firma de capital de riesgo (venture capital) del ecosistema de Javier.',
+    href: 'https://genivs.vc',
   },
   { periodo: 'Hoy', nombre: 'El Arte de Invertir', rol: 'Co-conductor', descripcion: 'Co-conductor del programa' },
   {
@@ -73,13 +77,32 @@ const empresas: Empresa[] = [
     <ul class="empresas__grid">
       {
         empresas.map((e, i) => (
-          <li class="empresa">
+          <li class:list={['empresa', e.href && 'empresa--enlace']}>
             <div class="mini empresa__fila">
               <span class="empresa__num">{String(i + 1).padStart(2, '0')}</span>
-              <span class="empresa__periodo">{e.periodo}</span>
+              <span class="empresa__periodo">
+                {e.periodo}
+                {e.href && <span aria-hidden="true"> ↗</span>}
+              </span>
             </div>
             <h3 class="empresa__nombre">
-              {e.logo ? (
+              {e.href ? (
+                // El ::after del link cubre toda la tarjeta.
+                <a class="empresa__enlace" href={e.href} target="_blank" rel="noopener noreferrer">
+                  {e.logo ? (
+                    <Image
+                      src={e.logo.src}
+                      alt={e.nombre}
+                      width={e.logo.w}
+                      densities={[1, 2]}
+                      class="empresa__logo"
+                      style={`--alto: ${e.logo.h}px`}
+                    />
+                  ) : (
+                    <span class="display empresa__marca">{e.nombre}</span>
+                  )}
+                </a>
+              ) : e.logo ? (
                 <Image
                   src={e.logo.src}
                   alt={e.nombre}
@@ -139,6 +162,32 @@ const empresas: Empresa[] = [
     border: 1px solid var(--linea-clara);
     border-radius: 8px;
     background: var(--fondo-blanco);
+  }
+
+  .empresa--enlace {
+    position: relative;
+    transition: border-color 0.2s ease;
+  }
+
+  .empresa--enlace:hover,
+  .empresa--enlace:focus-within {
+    border-color: var(--texto-tinta);
+  }
+
+  .empresa__enlace::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+  }
+
+  .empresa__enlace:focus-visible {
+    outline: none;
+  }
+
+  .empresa--enlace:has(.empresa__enlace:focus-visible) {
+    outline: 2px solid var(--marca-electrico-claro);
+    outline-offset: 3px;
   }
 
   .empresa__fila {
