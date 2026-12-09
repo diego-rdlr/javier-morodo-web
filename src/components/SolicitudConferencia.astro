@@ -5,36 +5,12 @@
  * (lista 461) se llena solo. Los `value` de los desplegables son los valores internos en HubSpot.
  */
 import DialogoFormulario from './ui/DialogoFormulario.astro';
+import CampoWhatsapp from './ui/CampoWhatsapp.astro';
 
 const opciones = {
   tipo: ['Conferencia', 'Taller', 'Panel', 'Otro'],
   modalidad: ['Presencial', 'Virtual'],
   audiencia: ['Menos de 100', '100 a 500', '500 a 1,000', 'Más de 1,000'],
-  // Lada del WhatsApp. México primero (la mayoría), luego Norteamérica, Latinoamérica y España.
-  ladas: [
-    ['🇲🇽', '+52', 'México'],
-    ['🇺🇸', '+1', 'Estados Unidos'],
-    ['🇨🇦', '+1', 'Canadá'],
-    ['🇨🇴', '+57', 'Colombia'],
-    ['🇦🇷', '+54', 'Argentina'],
-    ['🇨🇱', '+56', 'Chile'],
-    ['🇵🇪', '+51', 'Perú'],
-    ['🇪🇸', '+34', 'España'],
-    ['🇧🇷', '+55', 'Brasil'],
-    ['🇪🇨', '+593', 'Ecuador'],
-    ['🇺🇾', '+598', 'Uruguay'],
-    ['🇵🇾', '+595', 'Paraguay'],
-    ['🇧🇴', '+591', 'Bolivia'],
-    ['🇻🇪', '+58', 'Venezuela'],
-    ['🇵🇦', '+507', 'Panamá'],
-    ['🇨🇷', '+506', 'Costa Rica'],
-    ['🇬🇹', '+502', 'Guatemala'],
-    ['🇸🇻', '+503', 'El Salvador'],
-    ['🇭🇳', '+504', 'Honduras'],
-    ['🇳🇮', '+505', 'Nicaragua'],
-    ['🇩🇴', '+1', 'República Dominicana'],
-    ['🇵🇷', '+1', 'Puerto Rico'],
-  ],
   tema: [
     'Mentalidad patrimonial',
     'Educación financiera para todos',
@@ -59,23 +35,7 @@ const opciones = {
     <label>Nombre <input name="firstname" required autocomplete="given-name" /></label>
     <label>Apellido <input name="lastname" required autocomplete="family-name" /></label>
     <label>Correo <input name="email" type="email" required autocomplete="email" /></label>
-    <div class="solicitud__telefono">
-      <span id="solicitud-conferencia-whatsapp">WhatsApp</span>
-      <div class="solicitud__telefono-campos">
-        {/* Sin `name`: la lada se une al número en `phone` antes de enviar a HubSpot. */}
-        <select data-lada aria-label="Lada del país" autocomplete="tel-country-code">
-          {opciones.ladas.map(([bandera, lada, pais]) => <option value={lada} title={pais}>{bandera} {lada}</option>)}
-        </select>
-        <input
-          name="phone"
-          type="tel"
-          required
-          autocomplete="tel-national"
-          placeholder="55 1234 5678"
-          aria-labelledby="solicitud-conferencia-whatsapp"
-        />
-      </div>
-    </div>
+    <CampoWhatsapp id="solicitud-conferencia" />
     <label>Organización <input name="company" required autocomplete="organization" /></label>
     <label>Cargo <input name="jobtitle" autocomplete="organization-title" /></label>
   </fieldset>
