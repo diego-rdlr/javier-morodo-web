@@ -1,0 +1,56 @@
+---
+/**
+ * WhatsApp con selector de lada, para los formularios dentro de DialogoFormulario.
+ * El <select> no lleva `name`: DialogoFormulario antepone la lada al valor de `phone` al enviar.
+ */
+interface Props {
+  /** Prefijo para el id de la etiqueta (debe ser único en la página). */
+  id: string;
+  required?: boolean;
+}
+
+const { id, required = true } = Astro.props;
+
+// México primero (la mayoría), luego Norteamérica, Latinoamérica y España.
+const ladas = [
+  ['🇲🇽', '+52', 'México'],
+  ['🇺🇸', '+1', 'Estados Unidos'],
+  ['🇨🇦', '+1', 'Canadá'],
+  ['🇨🇴', '+57', 'Colombia'],
+  ['🇦🇷', '+54', 'Argentina'],
+  ['🇨🇱', '+56', 'Chile'],
+  ['🇵🇪', '+51', 'Perú'],
+  ['🇪🇸', '+34', 'España'],
+  ['🇧🇷', '+55', 'Brasil'],
+  ['🇪🇨', '+593', 'Ecuador'],
+  ['🇺🇾', '+598', 'Uruguay'],
+  ['🇵🇾', '+595', 'Paraguay'],
+  ['🇧🇴', '+591', 'Bolivia'],
+  ['🇻🇪', '+58', 'Venezuela'],
+  ['🇵🇦', '+507', 'Panamá'],
+  ['🇨🇷', '+506', 'Costa Rica'],
+  ['🇬🇹', '+502', 'Guatemala'],
+  ['🇸🇻', '+503', 'El Salvador'],
+  ['🇭🇳', '+504', 'Honduras'],
+  ['🇳🇮', '+505', 'Nicaragua'],
+  ['🇩🇴', '+1', 'República Dominicana'],
+  ['🇵🇷', '+1', 'Puerto Rico'],
+];
+---
+
+<div class="solicitud__telefono">
+  <span id={`${id}-whatsapp`}>WhatsApp</span>
+  <div class="solicitud__telefono-campos">
+    <select data-lada aria-label="Lada del país" autocomplete="tel-country-code">
+      {ladas.map(([bandera, lada, pais]) => <option value={lada} title={pais}>{bandera} {lada}</option>)}
+    </select>
+    <input
+      name="phone"
+      type="tel"
+      required={required}
+      autocomplete="tel-national"
+      placeholder="55 1234 5678"
+      aria-labelledby={`${id}-whatsapp`}
+    />
+  </div>
+</div>
