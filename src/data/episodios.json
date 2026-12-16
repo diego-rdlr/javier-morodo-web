@@ -1,23 +1,29 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-16",
   "episodios": [
     {
+      "id": "5sAvUyFrrfU",
+      "titulo": "Arriesgas 2.5 millones para ganar 500 mil, las cuentas reales de una preventa",
+      "vistas": "15 K",
+      "publicado": "2026-12-13"
+    },
+    {
       "id": "UqZ9WK0gOIk",
-      "titulo": "Warren Buffett trabajó hasta los 95, por qué creo que retirarte es una trampa",
-      "vistas": "9.5 K",
+      "titulo": "Estuve en la última asamblea de Warren Buffett, 10 lecciones que me llevo",
+      "vistas": "11 K",
       "publicado": "2026-12-06"
     },
     {
       "id": "a8vljl52Kss",
       "titulo": "Bitcoin y la amenaza cuántica, mis 3 conclusiones antes de entrar en pánico - Episodio Especial",
-      "vistas": "19 K",
+      "vistas": "20 K",
       "publicado": "2026-12-04"
     },
     {
       "id": "gUPqLOm_cQg",
       "titulo": "George Akerlof ganó el Nobel explicando por qué te llega lo que nadie más quiso",
-      "vistas": "21 K",
+      "vistas": "23 K",
       "publicado": "2026-11-29"
     },
     {
@@ -31,12 +37,6 @@
       "titulo": "Cómo dejar de vender en pánico cuando tu portafolio se pone en rojo y qué hacer antes",
       "vistas": "15 K",
       "publicado": "2026-11-15"
-    },
-    {
-      "id": "VxYvL9IaMko",
-      "titulo": "Lo que aprendí después de vender antes de tiempo, uno de mis peores errores",
-      "vistas": "16 K",
-      "publicado": "2026-11-08"
     }
   ]
 }
