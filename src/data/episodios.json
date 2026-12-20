@@ -1,7 +1,13 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-20",
   "episodios": [
+    {
+      "id": "1crO9duBtcQ",
+      "titulo": "Corea del Sur hoy produce 3 veces más que México por habitante, qué pasó",
+      "vistas": "509",
+      "publicado": "2026-12-20"
+    },
     {
       "id": "5sAvUyFrrfU",
       "titulo": "Arriesgas 2.5 millones para ganar 500 mil, las cuentas reales de una preventa",
@@ -31,12 +37,6 @@
       "titulo": "Bridgewater y Druckenmiller soltaron Google y Berkshire no, quién tiene razón",
       "vistas": "13 K",
       "publicado": "2026-11-22"
-    },
-    {
-      "id": "Js9tYLtTOok",
-      "titulo": "Cómo dejar de vender en pánico cuando tu portafolio se pone en rojo y qué hacer antes",
-      "vistas": "15 K",
-      "publicado": "2026-11-15"
     }
   ]
 }
