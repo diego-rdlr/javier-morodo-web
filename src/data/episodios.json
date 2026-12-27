@@ -1,11 +1,17 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "episodios": [
+    {
+      "id": "DnyJZfCql_0",
+      "titulo": "Por qué ahorrar de más también te puede salir caro y otras 10 reflexiones",
+      "vistas": "2.1 K",
+      "publicado": "2026-12-27"
+    },
     {
       "id": "1crO9duBtcQ",
       "titulo": "Por qué pagarle mejor a tu gente puede ser buen negocio para tu empresa",
-      "vistas": "9.9 K",
+      "vistas": "10 K",
       "publicado": "2026-12-20"
     },
     {
@@ -31,12 +37,6 @@
       "titulo": "George Akerlof ganó el Nobel explicando por qué te llega lo que nadie más quiso",
       "vistas": "23 K",
       "publicado": "2026-11-29"
-    },
-    {
-      "id": "4avjq03TX8Q",
-      "titulo": "Bridgewater y Druckenmiller soltaron Google y Berkshire no, quién tiene razón",
-      "vistas": "13 K",
-      "publicado": "2026-11-22"
     }
   ]
 }
