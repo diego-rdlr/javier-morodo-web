@@ -1,10 +1,16 @@
 {
   "playlist": "PLwdXcQkLGge8nBTD_FmeCFv1z6Z-s7few",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "episodios": [
     {
+      "id": "LWhjmNcoens",
+      "titulo": "Guerra, tasas al alza y bitcoin en 41,000, 3 lecciones para tu portafolio",
+      "vistas": "1",
+      "publicado": null
+    },
+    {
       "id": "DnyJZfCql_0",
-      "titulo": "11 reflexiones sobre dinero, familia y retiro para cerrar bien tu año",
+      "titulo": "Ya no me alcanzaba para vivir en Estados Unidos y esto me dijo un inversionista",
       "vistas": "10 K",
       "publicado": "2026-12-27"
     },
@@ -31,12 +37,6 @@
       "titulo": "Bitcoin y la amenaza cuántica, mis 3 conclusiones antes de entrar en pánico - Episodio Especial",
       "vistas": "20 K",
       "publicado": "2026-12-04"
-    },
-    {
-      "id": "gUPqLOm_cQg",
-      "titulo": "George Akerlof ganó el Nobel explicando por qué te llega lo que nadie más quiso",
-      "vistas": "23 K",
-      "publicado": "2026-11-29"
     }
   ]
 }
